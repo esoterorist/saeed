@@ -87,6 +87,7 @@
       },
       "sameAs": [
         "https://doctoreto.com/doctor/dr-saeed-anori/MbvVwJ",
+        "https://nobat.ir/doctor/%D8%AF%DA%A9%D8%AA%D8%B1-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%A7%D9%86%D9%88%D8%B1%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86/dr-175m/",
         "https://www.google.com/maps?cid=12176259196140332674"
       ]
     },
@@ -442,7 +443,6 @@ function setLang(l){
  document.querySelectorAll("[data-num]").forEach(e=>{const n=e.dataset.num;e.textContent=l==="fa"?fa(n):n;});
  document.querySelectorAll("[data-other]").forEach(e=>e.lang=o);
  document.querySelectorAll(".lang").forEach(e=>e.lang=o);
- document.title=D.name+(l==="fa"?" | ":" | ")+D.spec_short;
  
  document.dispatchEvent(new CustomEvent("langchange",{detail:l}));
 }
